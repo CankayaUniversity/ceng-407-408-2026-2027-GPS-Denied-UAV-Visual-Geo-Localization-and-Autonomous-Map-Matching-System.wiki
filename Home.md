@@ -1,5 +1,3 @@
-Welcome to the ceng-407-408-2026-2027-GPS-Denied-UAV-Visual-Geo-Localization-and-Autonomous-Map-Matching-System wiki!
-
 # ABSTRACT
 
 Satellite-based navigation is the most common source of positioning for Unmanned Aerial Vehicles (UAVs). However, this source cannot be relied upon during jamming or spoofing attacks, or when infrastructure is damaged by natural disasters. Inertial sensors can only bridge this gap for a short duration because measurement errors accumulate over time. Coupled with the possibility of communication link loss, the ability of the ground station to infer the vehicle's location from available imagery becomes an operational necessity.
