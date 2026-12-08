@@ -9,4 +9,4 @@
 - **WP6:** Integration of the system with the web-based GCS visualization interface
 
 ## Gantt Chart
-<img width="257" height="219" alt="IMG_4320" src="https://github.com/user-attachments/assets/d5ee5c93-2012-440b-b917-ca8437d984a0" />
+<img width="514" height="438" alt="IMG_4320" src="https://github.com/user-attachments/assets/d5ee5c93-2012-440b-b917-ca8437d984a0" />
