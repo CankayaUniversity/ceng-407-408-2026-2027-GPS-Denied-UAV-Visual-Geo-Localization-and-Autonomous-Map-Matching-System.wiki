@@ -8,9 +8,9 @@
 
 ## CENG 407 Final Report
 
-- [View CENG 407 Report](CENG-407-Final-Report)
+- [View CENG 407 Report](https://mozilla.github.io/pdf.js/web/viewer.html?file=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FCankayaUniversity%2Fceng-407-408-2026-2027-GPS-Denied-UAV-Visual-Geo-Localization-and-Autonomous-Map-Matching-System%2Ffiles%2FCENG407_Final_Report.pdf)
 - [Download CENG 407 Report (PDF)](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-GPS-Denied-UAV-Visual-Geo-Localization-and-Autonomous-Map-Matching-System/files/CENG407_Final_Report.pdf)
-- [View CENG 407 Project Report Appendix](Project-Report-Appendix)
+- [View CENG 407 Project Report Appendix](https://mozilla.github.io/pdf.js/web/viewer.html?file=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FCankayaUniversity%2Fceng-407-408-2026-2027-GPS-Denied-UAV-Visual-Geo-Localization-and-Autonomous-Map-Matching-System%2Ffiles%2FCENG407_408_Project_Report_Appendix_filled.pdf)
 - [Download CENG 407 Project Report Appendix (PDF)](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-GPS-Denied-UAV-Visual-Geo-Localization-and-Autonomous-Map-Matching-System/files/CENG407_408_Project_Report_Appendix_filled.pdf)
 
 # ABSTRACT
