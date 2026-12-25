@@ -6,6 +6,11 @@
 - [[Project Report Appendix|Project-Report-Appendix]]
 - [[Project Team Members|Project-Team-Members]]
 
+## CENG 407 Final Report
+
+- [View CENG 407 Project Report Appendix](Project-Report-Appendix)
+- [Download CENG 407 Project Report Appendix (PDF)](https://raw.githubusercontent.com/wiki/CankayaUniversity/ceng-407-408-2026-2027-GPS-Denied-UAV-Visual-Geo-Localization-and-Autonomous-Map-Matching-System/files/CENG407_408_Project_Report_Appendix_filled.pdf)
+
 # ABSTRACT
 
 Satellite-based navigation is the most common source of positioning for Unmanned Aerial Vehicles (UAVs). However, this source cannot be relied upon during jamming or spoofing attacks, or when infrastructure is damaged by natural disasters. Inertial sensors can only bridge this gap for a short duration because measurement errors accumulate over time. Coupled with the possibility of communication link loss, the ability of the ground station to infer the vehicle's location from available imagery becomes an operational necessity.
